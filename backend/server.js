@@ -36,7 +36,7 @@ const uploadProcessor = multer({ storage: storage });
 // =========================================================================
 // 2. MONGODB DATABASE CONNECTION & SCHEMAS
 // =========================================================================
-mongoose.connect(process.env.MONGO_URI, { useNewUrlParser: true, useUnifiedTopology: true })
+mongoose.connect(process.env.MONGO_URI)
     .then(() => console.log('✅ Connected to MTune MongoDB Atlas'))
     .catch(err => console.error('Database connection error:', err));
 
